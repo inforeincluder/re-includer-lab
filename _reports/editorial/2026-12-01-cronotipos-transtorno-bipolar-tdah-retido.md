@@ -41,7 +41,13 @@
 
 Manter em `_drafts/`. A amostra pequena e o desenho transversal exigem cautela, e o resumo não permite conferir todas as limitações e declarações da fonte. A nota não supera a falha eliminatória de acesso ao texto integral.
 
-## Integração
+## Integração — resultado confirmado
 
-- Atualização do status editorial feita na branch `editorial/publicacao-2026-12-01-transtorno-de-jogo`.
-- PR, commit final e checks: serão registrados após a integração.
+- PR de publicação: [#17](https://github.com/inforeincluder/re-includer-lab/pull/17), mesclado em 01/12/2026.
+- Branch de publicação: `editorial/publicacao-2026-12-01-transtorno-de-jogo`.
+- Commit da branch (head aprovado): `69307520f3e9a7ed87345c2f7a6adfc37f663ed7`.
+- Commit de merge na `main`: `79fe96cfc26eb3c2b64327a5bd221022a11284f0`.
+- Build e testes do PR: **sucesso** — [run 46645268657](https://github.com/inforeincluder/re-includer-lab/actions/runs/46645268657). Jekyll, verificação de sintaxe JavaScript, testes sintéticos e checagem de páginas, acessibilidade básica, links e recursos passaram.
+- Validação de código e workflows: **sucesso** — [run 46645268659](https://github.com/inforeincluder/re-includer-lab/actions/runs/46645268659).
+- Deploy após merge na `main`: **sucesso** — [run 46645412119](https://github.com/inforeincluder/re-includer-lab/actions/runs/46645412119).
+- A abertura HTTP direta dos permalinks no ambiente de consulta retornou erro de acesso. O deploy está confirmado pelo GitHub Actions; a renderização individual não foi verificada independentemente.
