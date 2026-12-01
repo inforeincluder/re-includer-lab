@@ -1,67 +1,42 @@
 ---
 layout: post
-title: "Interventions for managing ADHD symptoms in women with ADHD."
+title: "Protocolo Cochrane planeja avaliar intervenções para TDAH em mulheres adultas"
 date: 2026-11-27
-description: "Este documento descreve o plano de uma futura revisão sistemática Cochrane que pretende investigar a eficácia e os riscos de diferentes tipos de tratamentos..."
-categories: [tdah]
-tags: ["tdah", "mulheres", "saude-mental", "revisao-sistematica", "intervencoes"]
+description: "Protocolo de revisão Cochrane define perguntas sobre benefícios e riscos de intervenções farmacológicas, psicossociais, neurobiológicas e hormonais; ainda não apresenta resultados."
+categories: [tdah, neurodivergencia-adulta]
+tags: [tdah, mulheres, revisao-cochrane, saude-mental, pesquisa]
 authors: "Hoy BA, Jeyamohan N, Fenesi B"
-journal: "The Cochrane database of systematic reviews"
-publication_type: "não informado"
+journal: "Cochrane Database of Systematic Reviews"
+publication_type: "Protocolo de revisão sistemática Cochrane"
 publication_date: "2026-11-27"
-doi: "10.1002/14651858.cd016412"
+doi: "10.1002/14651858.CD016412"
 pmid: "43102100"
+pmcid: "PMC13813153"
 source_url: "https://pubmed.ncbi.nlm.nih.gov/43102100/"
-source_database: "PubMed"
-source_databases: ["PubMed"]
-evidence_level: "preliminar — trata-se de um protocolo de revisão sistemática que ainda não apresenta resultados ou conclusões."
-editorial_status: "aguardando revisão humana"
+evidence_level: "Protocolo sem resultados; não permite inferir eficácia ou segurança de intervenções."
+editorial_status: "RETIDO — texto integral do protocolo não acessível; métodos e desfechos não conferidos"
 ---
 
-> **Rascunho editorial — não publicado.** Texto preparado com auxílio de IA a partir do resumo bibliográfico. Confira o artigo original antes de aprovar.
+> **Decisão editorial — RETIDO (89/100).** O registro oficial do PubMed, DOI, autoria, data, objetivo e declarações de conflito de interesse foram conferidos. O texto integral está indicado como acesso livre, mas a página do PMC retornou uma verificação de navegador e a página da editora não pôde ser aberta. Os métodos detalhados e os desfechos planejados não foram conferidos.
 
-## O que o estudo investigou
+## O que o protocolo propõe
 
-Este documento descreve o plano de uma futura revisão sistemática Cochrane que pretende investigar a eficácia e os riscos de diferentes tipos de tratamentos (medicamentosos, psicossociais, neurobiológicos e hormonais) para controlar os sintomas do TDAH em mulheres adultas, abrangendo desde a fase de transição para a vida adulta até a terceira idade.
+Este documento é um protocolo de revisão Cochrane, não uma revisão concluída. Seu objetivo é avaliar benefícios e riscos de intervenções farmacológicas, psicossociais, neurobiológicas e hormonais para manejar sintomas de TDAH em mulheres adultas, a partir dos 18 anos e ao longo da vida adulta.
 
-## Tipo de estudo
+## O que ainda não sabemos
 
-Protocolo de revisão sistemática
+O protocolo não apresenta resultados, estimativas de eficácia, comparações entre tratamentos ou conclusões sobre segurança. Sua publicação indica quais perguntas os autores pretendem investigar, não que as intervenções tenham sido avaliadas ou demonstradas eficazes.
 
-## População e amostra
+## Por que o tema importa
 
-Mulheres adultas (18 anos ou mais)
+A revisão planejada pode ajudar a organizar uma literatura sobre intervenções para mulheres adultas com TDAH. Entretanto, qualquer conclusão sobre benefícios, riscos, diferenças por idade ou efeitos hormonais dependerá da revisão concluída e da qualidade dos estudos incluídos.
 
-## Métodos
+## Limite editorial desta versão
 
-O estudo propõe uma revisão sistemática Cochrane para avaliar intervenções farmacológicas, psicossociais, neurobiológicas e hormonais.
+O resumo oficial do PubMed confirma o objetivo geral, mas não permite conferir integralmente critérios de elegibilidade, estratégias de busca, desfechos primários e secundários, subgrupos ou plano de análise. Como a política editorial exige a leitura da fonte original, o material permanece retido até que o protocolo completo possa ser consultado.
 
-## Principais resultados
+## Referência
 
-Não informado no resumo (trata-se de um protocolo de pesquisa).
+Hoy BA, Jeyamohan N, Fenesi B. *Interventions for managing ADHD symptoms in women with ADHD*. Cochrane Database of Systematic Reviews. 2026;11:CD016412.
 
-## Limitações
-
-Não informado no resumo.
-
-## Relevância para neurodiversidade e 2e
-
-O tema é relevante para o portal por abordar a saúde mental e o manejo de sintomas de TDAH especificamente em mulheres, um grupo frequentemente subdiagnosticado ou com apresentações clínicas distintas.
-
-## O que não podemos concluir
-
-Não é possível concluir qualquer eficácia ou segurança de tratamentos, pois o estudo é apenas um protocolo de intenção de pesquisa e ainda não apresenta dados ou resultados.
-
-## Avaliação editorial da evidência
-
-**Classificação proposta:** preliminar — trata-se de um protocolo de revisão sistemática que ainda não apresenta resultados ou conclusões.
-
-## Referência e acesso
-
-Hoy BA, Jeyamohan N, Fenesi B (2026-11-27). *Interventions for managing ADHD symptoms in women with ADHD.*. The Cochrane database of systematic reviews. DOI: 10.1002/14651858.cd016412
-
-[Consultar publicação original](https://pubmed.ncbi.nlm.nih.gov/43102100/)
-
----
-
-**Revisão humana necessária:** confirmar a referência, conferir métodos e resultados no texto original, validar a classificação da evidência e revisar a redação antes de mover este arquivo para `_posts/`.
+[Registro no PubMed — PMID 43102100](https://pubmed.ncbi.nlm.nih.gov/43102100/) · [DOI 10.1002/14651858.CD016412](https://doi.org/10.1002/14651858.CD016412)
