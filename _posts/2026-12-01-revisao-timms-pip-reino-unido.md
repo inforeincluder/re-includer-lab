@@ -4,7 +4,7 @@ title: "Revisão Timms do PIP: propostas para tornar a avaliação da deficiênc
 date: 2026-12-01
 description: "A revisão britânica propõe mudanças no benefício PIP. O governo já aceitou duas medidas iniciais; a reforma mais ampla ainda depende de resposta e implementação."
 permalink: /trabalho-politicas-publicas/revisao-timms-pip-reino-unido/
-categories: [trabalho-politicas-publicas, educacao-inclusao]
+categories: [trabalho-politicas-publicas]
 tags: [politicas-publicas, beneficios-por-deficiencia, avaliacao-funcional, acessibilidade, co-producao, reino-unido, neurodivergencia]
 author: "2e Lab Brasil"
 publication_type: "Análise editorial de relatório oficial e resposta governamental"
