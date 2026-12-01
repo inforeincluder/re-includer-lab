@@ -1,67 +1,47 @@
 ---
 layout: post
-title: "Trends in Prescribed and Nonprescribed Attention Deficit Hyperactivity Disorder Medication Use Among Students in Grades 7 to 12 in Ontario, Canada (2013-2023)."
+title: "Uso prescrito e não prescrito de medicamentos para TDAH entre estudantes de Ontário (2013–2023)"
 date: 2026-11-27
-description: "Este estudo analisou o uso de medicamentos para TDAH entre estudantes do 7º ao 12º ano em Ontário, Canadá, entre 2013 e 2023. Os pesquisadores observaram um..."
-categories: [tdah]
-tags: ["tdah", "psicofarmacos", "adolescencia", "saude-escolar", "epidemiologia"]
+description: "Pesquisa populacional canadense descreve tendências de uso de medicamentos para TDAH entre estudantes; os resultados não medem prevalência de TDAH nem explicam as causas das mudanças."
+categories: [tdah, saude-bem-estar]
+tags: [tdah, medicamentos, adolescentes, epidemiologia, uso-nao-prescrito]
 authors: "McDonald AJ, Halladay J, Finkelstein Y, Hamilton HA, MacKillop J, Myran DT"
-journal: "The Journal of adolescent health : official publication of the Society for Adolescent Medicine"
-publication_type: "não informado"
+journal: "The Journal of Adolescent Health"
+publication_type: "Análise observacional de dados de pesquisas populacionais coletadas entre 2013 e 2023"
 publication_date: "2026-11-27"
 doi: "10.1016/j.jadohealth.2026.10.007"
 pmid: "43102451"
 source_url: "https://pubmed.ncbi.nlm.nih.gov/43102451/"
-source_database: "PubMed"
-source_databases: ["PubMed"]
-evidence_level: "moderada — o estudo utiliza uma amostra populacional robusta e dados longitudinais, embora dependa de autorrelato."
-editorial_status: "aguardando revisão humana"
+evidence_level: "Dados de pesquisa populacional com autorrelato; não estabelecem diagnóstico, causalidade ou prevalência brasileira."
+editorial_status: "RETIDO — texto integral do artigo não acessível; detalhes metodológicos e limitações pendentes de conferência"
 ---
 
-> **Rascunho editorial — não publicado.** Texto preparado com auxílio de IA a partir do resumo bibliográfico. Confira o artigo original antes de aprovar.
+> **Decisão editorial — RETIDO (76/100).** O registro e o resumo oficial do PubMed foram abertos. A página da editora Elsevier retornou erro 403; não foi possível conferir o texto integral, o desenho amostral detalhado, a ponderação, as taxas de resposta, as limitações completas e as declarações dos autores.
 
 ## O que o estudo investigou
 
-Este estudo analisou o uso de medicamentos para TDAH entre estudantes do 7º ao 12º ano em Ontário, Canadá, entre 2013 e 2023. Os pesquisadores observaram um aumento no uso geral desses fármacos, impulsionado principalmente por prescrições médicas, especialmente entre meninas e estudantes mais jovens. O estudo também identificou uma desconexão entre o uso da medicação e a autodeclaração de diagnóstico de TDAH pelos próprios estudantes.
+O estudo analisou dados de pesquisas populacionais com 34.137 estudantes do 7º ao 12º ano em Ontário, Canadá, coletados entre 2013 e 2023. O objetivo foi descrever tendências no uso de medicamentos para TDAH prescritos e não prescritos, com base em autorrelato dos estudantes.
 
-## Tipo de estudo
+O resumo disponível descreve dados de pesquisas ao longo de dez anos. Isso não significa que os mesmos estudantes tenham sido acompanhados individualmente durante todo o período; portanto, esta versão não caracteriza o estudo como uma coorte longitudinal.
 
-Estudo de base populacional (análise de dados de pesquisa)
+## Resultados informados no resumo
 
-## População e amostra
+O uso de qualquer medicamento para TDAH passou de 4,4% em 2013 para 6,2% em 2023. O uso prescrito permaneceu estável entre 2013 e 2017 e depois aumentou de 2,9% para 5,4% em 2023. O uso não prescrito subiu de 1,4% em 2013 para 2,7% em 2019 e retornou a 1,4% em 2023.
 
-34.137 estudantes do 7º ao 12º ano em Ontário, Canadá
+Em 2023, 11,7% dos participantes se identificaram como tendo TDAH. Entre os estudantes que relataram uso de medicamento prescrito, 25,4% não se identificaram como tendo TDAH; entre os que relataram uso não prescrito, essa proporção foi de 43,1%.
 
-## Métodos
+Essa discordância entre uso relatado e autoidentificação não permite concluir que houve prescrição inadequada, ausência de diagnóstico clínico ou uso indevido em cada caso. Autoidentificação em uma pesquisa não equivale à confirmação de diagnóstico em prontuário.
 
-Análise de dados de pesquisas populacionais realizadas entre 2013 e 2023, utilizando autorrelato sobre o uso de medicamentos para TDAH (prescritos e não prescritos) e cálculo de mudanças anuais médias na prevalência (AAPCs).
+## O que não se pode concluir
 
-## Principais resultados
+O estudo não demonstra se o aumento do uso prescrito decorre de maior prevalência de TDAH, maior acesso à avaliação, mudanças na prescrição ou outros fatores. Também não permite inferir tendências para o Brasil: os dados são de estudantes de Ontário e dependem de autorrelato.
 
-O uso de qualquer medicamento para TDAH subiu de 4,4% em 2013 para 6,2% em 2023. O uso prescrito aumentou acentuadamente a partir de 2017. O uso não prescrito subiu até 2019 e retornou aos níveis de 2013 em 2023. Observou-se que 25,4% dos usuários com prescrição e 43,1% dos usuários sem prescrição não se identificaram como tendo TDAH.
+## Por que a publicação está retida
 
-## Limitações
+A fonte primária foi localizada e o resumo confirma os números apresentados. Entretanto, sem o texto integral não é possível conferir a amostragem, a representatividade, a ponderação, os instrumentos, a definição de uso não prescrito, as análises por subgrupo e as limitações completas. Como o tema envolve medicamentos e adolescentes, a publicação exige essa conferência adicional.
 
-O estudo baseia-se em autorrelato dos estudantes, o que pode estar sujeito a vieses de memória ou precisão nas informações fornecidas.
+## Referência
 
-## Relevância para neurodiversidade e 2e
+McDonald AJ, Halladay J, Finkelstein Y, Hamilton HA, MacKillop J, Myran DT. *Trends in Prescribed and Nonprescribed Attention Deficit Hyperactivity Disorder Medication Use Among Students in Grades 7 to 12 in Ontario, Canada (2013–2023)*. The Journal of Adolescent Health. 2026.
 
-O tema é relevante para o portal ao discutir tendências no uso de psicofármacos em populações escolares, o que impacta debates sobre saúde mental, acesso a diagnósticos e práticas de prescrição em contextos educacionais.
-
-## O que não podemos concluir
-
-Não é possível concluir se o aumento no uso de medicamentos reflete um aumento real na prevalência do TDAH, melhoria no acesso ao diagnóstico ou casos de sobrediagnóstico. O estudo não estabelece causalidade entre o uso de medicamentos e o diagnóstico clínico.
-
-## Avaliação editorial da evidência
-
-**Classificação proposta:** moderada — o estudo utiliza uma amostra populacional robusta e dados longitudinais, embora dependa de autorrelato.
-
-## Referência e acesso
-
-McDonald AJ, Halladay J, Finkelstein Y, Hamilton HA, MacKillop J, Myran DT (2026-11-27). *Trends in Prescribed and Nonprescribed Attention Deficit Hyperactivity Disorder Medication Use Among Students in Grades 7 to 12 in Ontario, Canada (2013-2023).*. The Journal of adolescent health : official publication of the Society for Adolescent Medicine. DOI: 10.1016/j.jadohealth.2026.10.007
-
-[Consultar publicação original](https://pubmed.ncbi.nlm.nih.gov/43102451/)
-
----
-
-**Revisão humana necessária:** confirmar a referência, conferir métodos e resultados no texto original, validar a classificação da evidência e revisar a redação antes de mover este arquivo para `_posts/`.
+[Registro no PubMed — PMID 43102451](https://pubmed.ncbi.nlm.nih.gov/43102451/) · [DOI 10.1016/j.jadohealth.2026.10.007](https://doi.org/10.1016/j.jadohealth.2026.10.007)
