@@ -46,3 +46,13 @@
 - Branch: `editorial/publicacoes-escola-vacinas-2026-12-25`
 - PR: a ser criada após os arquivos.
 - Build/deploy: pendentes no momento da elaboração deste relatório.
+
+
+## Fluxo GitHub — atualização de 25/12/2026
+
+- PR: https://github.com/inforeincluder/re-includer-lab/pull/25 (aberta contra `main`).
+- Branch: `editorial/publicacoes-escola-vacinas-2026-12-25`.
+- Commit inicial dos arquivos: `d4580463b592ba93c1eeb0db099bd548c7bfdf0c` (head atual poderá avançar com atualizações do relatório).
+- Checks de build Jekyll e validação de código/workflows: **em fila** no momento desta atualização; merge bloqueado até conclusão verde.
+- Deploy dos artigos: ainda não iniciado para esta PR.
+- PR anterior #24 foi mesclada em 25/12/2026; deploy concluído com sucesso em https://github.com/inforeincluder/re-includer-lab/actions/runs/51783763104.
