@@ -1,0 +1,38 @@
+# Relatório editorial — ambiente enriquecido e comportamentos semelhantes ao autismo em camundongos
+
+- Data: 25/12/2026
+- Arquivo: `_drafts/2026-12-21-effect-of-different-periods-of-enriched-environment-on-autism-like-beh-771c54d4.md`
+- Nota: **68/100**
+- Decisão: **RETIDO — CORRIGIR E REAVALIAR**
+
+## Pontuação
+
+| Dimensão | Pontos |
+|---|---:|
+| Evidências e fontes | 15/30 |
+| Precisão factual | 15/20 |
+| Relevância e utilidade | 11/15 |
+| Qualidade editorial | 8/10 |
+| Ética e responsabilidade | 10/10 |
+| Qualidade técnica | 9/15 |
+| **Total** | **68/100** |
+
+## Fonte e verificação
+
+O rascunho informa DOI 10.1016/j.pnpbp.2026.112069 e PMID 43223441. Foi localizado um registro secundário que reproduz um resumo e os dados bibliográficos, mas a abertura do DOI e do registro PubMed falhou nesta execução. Não foi possível conferir o artigo original, suplementos, método detalhado, resultados completos, limitações ou correções/retratações.
+
+Fonte secundária consultada, não suficiente para aprovação: https://psychiatryai.com/asd/effect-of-different-periods-of-enriched-environment-on-autism-like-behaviors-and-hippocampal-claudin-expression-in-maternally-separated-mice/.
+
+## Controle eliminatório
+
+**FALHOU:** texto integral da fonte primária inacessível. A política exige conferência da fonte original. O estudo é pré-clínico em 40 camundongos machos; qualquer implicação para pessoas deve permanecer estritamente limitada.
+
+## Correções necessárias para eventual reavaliação
+
+- Obter e conferir o texto integral publicado pelo periódico.
+- Verificar os grupos experimentais, randomização, testes comportamentais, análise de mRNA e resultados quantitativos.
+- Conferir limitações, financiamento, conflitos de interesse e eventuais correções.
+- Manter explícito que modelo animal não demonstra eficácia de ambiente enriquecido como intervenção para autismo em humanos.
+- Não usar a expressão “reduz sintomas de autismo” para descrever comportamento animal como se fosse resultado clínico humano.
+
+Nenhuma alteração foi feita no rascunho original. Não foi movido para `_posts/`.
