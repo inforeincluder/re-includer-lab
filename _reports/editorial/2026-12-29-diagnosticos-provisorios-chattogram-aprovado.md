@@ -55,6 +55,6 @@ Rascunho original preservado em `_drafts/`.
 
 Branch: `editorial/publicacao-diagnosticos-provisorios-2026-12-29`.
 
-PR e commit: a registrar após abertura da PR.
+PR: [#26](https://github.com/inforeincluder/re-includer-lab/pull/26). Commit mais recente da branch após ajuste de categoria: `1983ccb897eb703db8c1f6048a0aae575d7800f6`.
 
-Build/deploy: pendentes no momento deste relatório; não declarar publicação antes da confirmação do deploy.
+Checks da PR #26: em execução para o commit inicial; após ajuste de categoria, aguardando nova execução dos checks correspondentes ao head atualizado. Merge e deploy deste artigo ainda não realizados. A integração anterior da PR #25 teve build e deploy concluídos com sucesso em 29 dez. 2026.
