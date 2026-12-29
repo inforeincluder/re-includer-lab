@@ -3,7 +3,7 @@ layout: post
 title: "Diagnósticos provisórios e coocorrência na infância: o que um estudo de Bangladesh realmente mostra"
 date: 2026-12-29
 description: "Estudo transversal com 135 crianças atendidas em um centro privado de Bangladesh descreve apresentações provisórias de TDAH, autismo e atraso de linguagem — sem estimar prevalência populacional."
-categories: [autismo, tdah]
+categories: [autismo]
 tags: ["neurodesenvolvimento", "coocorrencia", "diagnostico-provisorio", "atraso-de-linguagem", "avaliacao-audiologica", "estudo-transversal"]
 authors: "Redação 2e Lab Brasil"
 journal: "Health Science Reports"
